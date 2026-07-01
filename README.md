@@ -4,7 +4,7 @@ Projekt zaliczeniowy z przedmiotu **Zarządzanie Big Data** realizowany na uczel
 
 ## 🚀 Działająca aplikacja online (Deployment)
 Aplikacja została wdrożona i jest dostępna publicznie pod adresem:
-👉 **[TUTAJ WKLEJ LINK, KTÓRY DOSTANIESZ ZE SHARE.STREAMLIT.IO]**
+👉 **https://big-data-projekt-i8hvtnn9xk4iyvygivo5wx.streamlit.app**
 
 ---
 
